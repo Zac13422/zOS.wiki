@@ -2,20 +2,21 @@ The system API is mainly used to keep your system up to date It's also used to l
 
 > Summary :  
 > [[1. Functions | System-API#1-functions]]  
-> [[1.1 update | System-API#11-update]]  
-> [[1.2 loadSysAPI | System-API#12-loadsysapi]]  
-> [[1.3 loadAllSysAPI | System-API#13-loadallsysapi]]  
+> [[1.1 system.update() | System-API#11-system.update()]]  
+> [[1.2 system.loadSysAPI(api) | System-API#12-system.loadsysapi(api)]]  
+> [[1.3 system.loadAllSysAPI() | System-API#13-system.loadallsysapi()]]  
 > [[2. Changelog | System-API#2-changelog]]  
 
 
 # 1. Functions  
 
-## 1.1 update  
+## 1.1 system.update()  
 The update function is used to keep your system up to date. Currently it downloads all the system files.
 It's composed of a Download function which is used to update one file, based on your branch. This function is called for each file present in the function. As of 0.2 the update function is called with the update program located in /bin .  
 Source code : <https://github.com/Zac13422/zOS/blob/master/api/system>
 
 ## 1.2 loadSysAPI  
+This function is pretty useful as it load the API passed as parameter as long as it's located in /api . If the API doesn't exist, it display an error message.
 
 ## 1.3 loadAllSysAPI  
 
