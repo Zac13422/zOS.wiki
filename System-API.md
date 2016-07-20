@@ -2,9 +2,9 @@ The system API is mainly used to keep your system up to date It's also used to l
 
 > Summary :  
 > [[1. Functions | System-API#1-functions]]  
-> [[1.1 system.update() | System-API#11-system.update()]]  
-> [[1.2 system.loadSysAPI(api) | System-API#12-system.loadsysapi(api)]]  
-> [[1.3 system.loadAllSysAPI() | System-API#13-system.loadallsysapi()]]  
+> [[1.1 system.update() | System-API#11-systemupdate()]]  
+> [[1.2 system.loadSysAPI(api) | System-API#12-systemloadsysapi(api)]]  
+> [[1.3 system.loadAllSysAPI() | System-API#13-systemloadallsysapi()]]  
 > [[2. Changelog | System-API#2-changelog]]  
 
 
