@@ -42,4 +42,4 @@ As of 0.2 the installer does the following things :
 ### 2.1 The Interface  
 zOS uses a command line based interface, called zsh (or zShell). As of 0.2 it looks like this:  
 
-[Imgur](http://i.imgur.com/Jm8hRvq.png)
+![Imgur](http://i.imgur.com/Jm8hRvq.png)
