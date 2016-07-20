@@ -46,4 +46,4 @@ zOS uses a command line based interface, called zsh (or zShell). As of 0.2 it lo
 ![Imgur](http://i.imgur.com/Jm8hRvq.png)  
   
 ### 2.2 The programs  
-For a complete list of programs see here:list of programs / list of APIs.
+For a complete list of programs see here : list of programs / list of APIs.
