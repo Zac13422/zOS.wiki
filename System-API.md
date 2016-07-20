@@ -5,7 +5,7 @@ The system API is mainly used to keep your system up to date It's also used to l
 > [[1.1 update | System-API#11-update]]  
 > [[1.2 loadSysAPI | System-API#12-loadsysapi]]  
 > [[1.3 loadAllSysAPI | System-API#13-loadallsysapi]]  
-> [[2. Changelog | System-API#2-changelog]]  
+> [[2. Changelog | System-API#2]]  
 
 
 # 1. Functions  
