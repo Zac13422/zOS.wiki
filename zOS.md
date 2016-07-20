@@ -8,6 +8,7 @@ zOS is an operating system designed for Computercraft's computers. It's designed
 > [[2. Usage | zOS#2usage]]  
 > [[2.1 The Interface | zOS#21-the-interface]]
 > [[2.2 The programs | zOS#22-the-programs]]
+> [[3. Versions | zOS#3version]]
 
 
 ## 1.Installation 
@@ -46,4 +47,7 @@ zOS uses a command line based interface, called zsh (or zShell). As of 0.2 it lo
 ![Imgur](http://i.imgur.com/Jm8hRvq.png)  
   
 ### 2.2 The programs  
-For a complete list of programs see here : list of programs / list of APIs.
+For a complete list of programs see here : list of programs / list of APIs.  
+  
+### 3. Versions  
+See here.
