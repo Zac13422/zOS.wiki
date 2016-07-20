@@ -15,9 +15,9 @@ The update function is used to keep your system up to date. Currently it downloa
 It's composed of a Download function which is used to update one file, based on your branch. This function is called for each file present in the function. As of 0.2 the update function is called with the update program located in /bin .  
 Source code : <https://github.com/Zac13422/zOS/blob/master/api/system>
 
-## 1.2 loadSysAPI  
+## 1.2 loadSysAPI(api)  
 This function is pretty useful as it load the API passed as parameter as long as it's located in /api . If the API doesn't exist, it display an error message.
 
-## 1.3 loadAllSysAPI  
+## 1.3 loadAllSysAPI()  
 
 # 2. Changelog  
