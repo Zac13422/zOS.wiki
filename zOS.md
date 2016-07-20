@@ -62,8 +62,8 @@ Here's a brief description of the system directories. zOS 0.2 contains the follo
 > /usr/bin : User made programs.  
 > /usr/data : User made programs' data.  
   
-# 2.3 The programs  
+## 2.3 The programs  
 For a complete list of programs see here : list of programs / list of APIs.  
   
-## 3. Versions  
+# 3. Versions  
 See here.
