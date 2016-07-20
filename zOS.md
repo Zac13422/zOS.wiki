@@ -10,5 +10,10 @@ zOS is an operating system designed for Computercraft's computers. It's designed
 
 ## 1.Installation 
 
+To install zOS you need to run on your computer the following command :  
+> pastebin run 4KUJMN3g  
+
+The installer's source code can be viewed here : <pastebin.com/4KUJMN3g>
+
 ## 2.Usage  
 ### 2.1 The Interface  
