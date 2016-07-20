@@ -8,7 +8,7 @@ zOS is an operating system designed for Computercraft's computers. It's designed
 > [[2. Usage | zOS#2usage]]  
 > [[2.1 The Interface | zOS#21-the-interface]]  
 > [[2.2 The Directories | zOS#22-the-directories]]  
-> [[2.3 The programs | zOS#22-the-programs]]  
+> [[2.3 The programs | zOS#23-the-programs]]  
 > [[3. Versions | zOS#3versions]]  
 
 
