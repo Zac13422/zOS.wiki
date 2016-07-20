@@ -3,16 +3,16 @@
 zOS is an operating system designed for Computercraft's computers. It's designed for normal and advanced computers  but not for their pocket counterparts.
 
 > Summary :  
-> [[1. Installation | zOS#1installation]]  
+> [[1. Installation | zOS#1-installation]]  
 > [[1.1 Install process | zOS#11-install-process]]  
-> [[2. Usage | zOS#2usage]]  
+> [[2. Usage | zOS#2-usage]]  
 > [[2.1 The Interface | zOS#21-the-interface]]  
 > [[2.2 The Directories | zOS#22-the-directories]]  
 > [[2.3 The programs | zOS#23-the-programs]]  
-> [[3. Versions | zOS#3versions]]  
+> [[3. Versions | zOS#3-versions]]  
 
 
-# 1.Installation 
+# 1. Installation 
 
 To install zOS you need to run on your computer the following command :  
 > pastebin run 4KUJMN3g  
@@ -41,7 +41,7 @@ As of 0.2 the installer does the following things :
 -Ask you to set the first user's password  
 -Reboot the computer  
   
-# 2.Usage  
+# 2. Usage  
 ## 2.1 The Interface  
 zOS uses a command line based interface, called zsh (or zShell). As of 0.2 it looks like this:  
 
