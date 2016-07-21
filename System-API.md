@@ -23,3 +23,6 @@ This function is pretty useful as it load the API passed as parameter as long as
 This function gathers all APIs located in /api directory and load them with system.loadSysAPI within a for loop.  
 
 # 2. Changelog  
+  
+0.2 : Introduced the branch system.  
+0.1 : Introduced.
