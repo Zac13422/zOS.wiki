@@ -1,1 +1,1 @@
-This directory contains the system's APIs
+In zOS, there are 2 main folders for the APIs, /api and /usr/api.  
