@@ -2,8 +2,8 @@
 [[zOS | zOS]]  
   
 ### Directories
-[[ /api | ]]  
-[[ /bin | ]]  
+[[ /api | -api]]  
+[[ /bin | -bin]]  
 [[ /bin/ccUnchanged | ]]  
 [[ /bin/hidden | ]]  
 [[ /data | ]]  
