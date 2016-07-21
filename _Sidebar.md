@@ -1,6 +1,20 @@
 [Home Page](https://github.com/Zac13422/zOS/wiki)  
 [[zOS | zOS]]  
   
+### Directories
+-[[ /api | ]]  
+-[[ /bin | ]]  
+-[[ /bin/ccUnchanged | ]]  
+-[[ /bin/hidden | ]]  
+-[[ /data | ]]  
+-[[ /home | ]]  
+-[[ /root | ]]  
+-[[ /tmp | ]]  
+-[[ /usr | ]]  
+-[[ /usr/api | ]]  
+-[[ /usr/bin | ]]  
+-[[ /usr/data | ]]  
+  
 ### [[APIs | APIs-list]]  
 -[[System API | System-API]]  
 -[[Text API | Text-API]]  
