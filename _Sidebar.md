@@ -12,7 +12,7 @@
 * [[ /root | ]]  
 * [[ /tmp | ]]  
 * [[ /usr | ]]  
-* [[ /usr/api | APIs-directories]]  
+* [[ /usr/api | APIs-directories#2-usrapi]]  
 * [[ /usr/bin | ]]  
 * [[ /usr/data | ]]  
   
