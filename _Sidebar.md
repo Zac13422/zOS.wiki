@@ -7,20 +7,20 @@
 -[[User API | User-API]]  
   
 ### [[Programs | Programs-list]]
--cd
--cp
--date
--edit
--logout
--lua
--mkdir
--mv
--passwd
--pwd
--reboot
--rename
--rm
--shutdown
--update
--useradd
--zsh
+-[[cd | cd]]  
+-[[cp | cp]]  
+-[[date | date]]  
+-[[edit | edit]]  
+-[[logout | logout]]  
+-[[lua | lua]]  
+-[[mkdir | mkdir]]  
+-[[mv | mv]]  
+-[[passwd | passwd]]  
+-[[pwd | pwd]]  
+-[[reboot | reboot]]  
+-[[rename | rename]]  
+-[[rm | rm]]  
+-[[shutdown | shutdown]]  
+-[[update | update]]  
+-[[useradd | useradd]]  
+-[[zsh | zsh]]  
