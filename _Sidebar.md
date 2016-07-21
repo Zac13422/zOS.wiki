@@ -3,7 +3,7 @@
 [[Version History | ]]  
   
 ### Directories
-* [[ /api | api]]  
+* [[ /api | APIs-directories]]  
 * [[ /bin | bin]]  
 * [[ /bin/ccUnchanged | ]]  
 * [[ /bin/hidden | ]]  
@@ -12,7 +12,7 @@
 * [[ /root | ]]  
 * [[ /tmp | ]]  
 * [[ /usr | ]]  
-* [[ /usr/api | ]]  
+* [[ /usr/api | APIs-directories]]  
 * [[ /usr/bin | ]]  
 * [[ /usr/data | ]]  
   
