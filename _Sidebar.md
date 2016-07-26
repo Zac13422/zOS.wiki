@@ -4,7 +4,7 @@
   
 ### Directories
 * [[ /api | APIs-directories#1-api]]  
-* [[ /bin | Programs-directories#2-bin]]  
+* [[ /bin | Programs-directories#1-bin]]  
 * [[ /bin/ccUnchanged | ]]  
 * [[ /bin/hidden | ]]  
 * [[ /data | ]]  
