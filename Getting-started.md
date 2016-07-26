@@ -21,25 +21,7 @@ The installer's source code can be viewed here : <http://pastebin.com/4KUJMN3g>
 
 ## 1.1 Install process  
 
-As of 0.2 the installer does the following things :  
-1st Part:  
--Ask you if you want to use the testing branch.  
--Warning you that zOS format the entire hard drive and asks you if you want to continue.  
--If you continue, it deletes all the files on your computer except the rom folder which is read-only.  
-  
-2nd Part:  
--Writing your current branch in the /data/zpm folder.  
--Creating all the directories.  
--Copying the content of /rom/programs into /bin/ccUnchanged and deletes all the reimplemented programs.  
--Downloading the system API, load it and perform a system update. This download all zOS programs and APIs.  
--Creating the usernumber and userlist in /data/usrdata. The 2 files are essential for user management.  
-  
-3rd Part:  
--Ask you to set the computer's name and set it.  
--Ask you to set the root password  
--Ask you to set the first user's name  
--Ask you to set the first user's password  
--Reboot the computer  
+
   
 # 2. Usage  
 ## 2.1 The Interface  
