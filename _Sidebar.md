@@ -1,5 +1,5 @@
 [Home Page](https://github.com/Zac13422/zOS/wiki)  
-[[zOS | zOS]]  
+[[zOS | Getting-started]]  
 [[Version History | Version-History]]  
   
 ### Directories
