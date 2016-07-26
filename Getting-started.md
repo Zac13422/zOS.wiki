@@ -3,13 +3,13 @@
 zOS is an operating system designed for Computercraft's computers. It's designed for normal and advanced computers  but not for their pocket counterparts.
 
 > Summary :  
-> [[1. Installation | zOS#1-installation]]  
-> [[1.1 Install process | zOS#11-install-process]]  
-> [[2. Usage | zOS#2-usage]]  
-> [[2.1 The Interface | zOS#21-the-interface]]  
-> [[2.2 The Directories | zOS#22-the-directories]]  
-> [[2.3 The programs | zOS#23-the-programs]]  
-> [[3. Versions | zOS#3-versions]]  
+> [[1. Installation | Getting-started#1-installation]]  
+> [[1.1 Install process | Getting-started#11-install-process]]  
+> [[2. Usage | Getting-started#2-usage]]  
+> [[2.1 The Interface | Getting-started#21-the-interface]]  
+> [[2.2 The Directories | Getting-started#22-the-directories]]  
+> [[2.3 The programs | Getting-started#23-the-programs]]  
+> [[3. Versions | Getting-started#3-versions]]  
 
 
 # 1. Installation 
