@@ -4,7 +4,7 @@
   
 ### Directories
 * [[ /api | APIs-directories#1-api]]  
-* [[ /bin | bin]]  
+* [[ /bin | Programs-directories#2-bin]]  
 * [[ /bin/ccUnchanged | ]]  
 * [[ /bin/hidden | ]]  
 * [[ /data | ]]  
@@ -13,7 +13,7 @@
 * [[ /tmp | ]]  
 * [[ /usr | ]]  
 * [[ /usr/api | APIs-directories#2-usrapi]]  
-* [[ /usr/bin | ]]  
+* [[ /usr/bin | Programs-directories#2-usrbin]]  
 * [[ /usr/data | ]]  
   
 ### [[APIs | APIs-list]]  
